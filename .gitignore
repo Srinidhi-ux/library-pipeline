@@ -7,6 +7,12 @@ __pycache__/
 *.so
 
 # Distribution / packaging
+
+library_data_*/
+data/
+*.csv
+*.zip
+*.duckdb
 .Python
 build/
 develop-eggs/
